@@ -1,1 +1,0 @@
-Eğer kimya veritabanımızı genişletmek istersek, [burada](https://pubchem.ncbi.nlm.nih.gov/source/) 835 farklı kaynaktan scrape edilebilecek milyonlarca kimyasala ait bilgi var.
