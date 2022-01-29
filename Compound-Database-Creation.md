@@ -4,7 +4,7 @@
 - We will create a list of "TOCHeading"s that we want to store in our database. (Çağrı will create this.)
 
 ## TOCheadings
-**- A manual code will be developed based on the "TOCHeading"s wanted.**
+**A manual code will be developed based on the "TOCHeading"s wanted.**
 - **Rate Limits:**
   - [Dynamic Request Throttling](https://pubchemdocs.ncbi.nlm.nih.gov/dynamic-request-throttling)
   - _MaxRecords - integer - maximum number of hits - 2M_
