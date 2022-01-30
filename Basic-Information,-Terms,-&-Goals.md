@@ -40,6 +40,8 @@ There are 3 main ways to access data:
     * [Compound](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/CURRENT-Full/XML/): Full and incremental data dump for PubChem compounds (without annotations and 3-D conformer models).
     * [3D Compound](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound_3D/): Computationally generated 3-D structures for PubChem compounds, along with other 3-D properties such as molecular volume, shape quadrupoles, shape fingerprint, etc.
 
+## Difference Between PUG-View vs. PUG-REST
+
 PUG-View can be easily confused with PUG-REST. Although both PUG-View and PUG-REST are REST-like interfaces, they aim to serve distinct kinds of data in general. PUG-REST primarily provides access to data that can be readily structured, such as computed properties of compounds, activity data for assays, associations (cross-references) between PubChem records and other resources, and so on. On the other hand, PUG-View is intended to support the retrieval of unstructured, largely textual annotation data (e.g., excerpts about handling or first aid procedure for a chemical). The data models for the JSON/XML returned by these services are also completely different. In general, PUG-REST is intended to be used to grab small, specific bits of information; whereas PUG-View is used for larger reports, another reason that PUG-View does not handle multiple records in a single request.
 
 * Some users are often confused with PUG-View and PUG-REST.  While PUG-REST retrieves property values computed by PubChem, PUG-View retrieves annotations collected from other data sources. 
