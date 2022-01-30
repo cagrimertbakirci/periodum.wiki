@@ -4,7 +4,7 @@ This Wiki is about creating a compound database obtained from [PubChem](https://
 ## Compounds, NOT Substances!
 There are two main types of data in PubChem that we are interested in:
 * **Substances:** These are chemical information submitted to PubChem from more than 1 source. They may be repetitive and disorganized. There are [277,335,999 (277M)](https://pubchemdocs.ncbi.nlm.nih.gov/statistics) of these substances.
-* **Compounds:** These are PubChem chemicals combed through the substances submitted and that are [standardized](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702940/#SEC3-2). There are [110,376,731 (110M)](https://pubchemdocs.ncbi.nlm.nih.gov/statistics) compounds. These are identified with a **[PubChem Compound ID (CID)](https://evrimagaci.org/public/content_media/318681a4ed6cb2ca971b985988df56c3.png)** number. For example, CID=2244 belongs to [Aspirin](https://pubchem.ncbi.nlm.nih.gov/compound/aspirin).
+* **Compounds:** These are PubChem chemicals combed through the substances submitted and that are [standardized](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4702940/#SEC3-2). There are [110,376,731 (110M)](https://pubchemdocs.ncbi.nlm.nih.gov/statistics) compounds. These are identified with a **[PubChem Compound ID (CID)](https://evrimagaci.org/public/content_media/318681a4ed6cb2ca971b985988df56c3.png)** number. For example, CID=222 belongs to [Ammonia](https://pubchem.ncbi.nlm.nih.gov/compound/222).
 
 _**In Periodum, we want to use Compounds, not Substances**_, because we want the most standardized and distilled data. In other words, for this project, **we will ignore** the following data types for now:
 * Substances
