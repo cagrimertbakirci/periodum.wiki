@@ -10,9 +10,9 @@ This script will be a part of the [Periodum-API](https://github.com/evrimagaci/p
 However, there's a rate limiter while using the [PubChem's REST API](https://pubchemdocs.ncbi.nlm.nih.gov/pug-rest). Therefore the script must follow the limits and behave accordingly.
 
 The script's model would be like;
- - Send a request here: https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{compund_id}/JSON/ _ex: You may use 222 as compound id_
+- Send a request here: https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/{compund_id}/JSON/ _ex: You may use 222 as compound id_
 - This request will return a full record of the compound information in `JSON` format.
-- Parse *only* necessary data objects for Periodum that provided [here](tocheading.csv) and *save* it to the DB with the `compound_id` combine with `data` property. _DB_ schema will be defined later in the API project.
+- Parse *only* necessary data objects for Periodum that provided [here](https://docs.google.com/spreadsheets/d/1dH7d51UUrMOMmVlLZn6Mwk9zSIgJ3P5tp-V6edlqxQk/edit?usp=sharing) and *save* it to the DB with the `compound_id` combine with `data` property. _DB_ schema will be defined later in the API project.
 
 This is basic behaviour of the script. Since there're over *110M+* records the script must expect a `start` (Integer) and and `end` (Integer) `compound id` as parameters to iterate the requests, by following the rate limits. So, we can run it on multiple servers at the same time. This parameters must be passed through command args.
 
