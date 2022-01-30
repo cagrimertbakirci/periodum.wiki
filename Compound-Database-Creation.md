@@ -40,26 +40,3 @@ There are 3 main ways to access data:
   * [FTP](https://ftp.ncbi.nlm.nih.gov/pubchem/)
     * [Compound](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/CURRENT-Full/XML/): Full and incremental data dump for PubChem compounds (without annotations and 3-D conformer models).
     * [3D Compound](https://ftp.ncbi.nlm.nih.gov/pubchem/Compound_3D/):Computationally generated 3-D structures for PubChem compounds, along with other 3-D properties such as molecular volume, shape quadrupoles, shape fingerprint, etc.
-
-## Currently Preferred Method
-- Send a request here: https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/data/compound/2244/JSON/ 
-- This gives a full record of the compound.
-- We will create a list of "TOCHeading"s that we want to store in our database. (Çağrı will create this.)
-
-## TOCheadings
-**A manual code will be developed based on the "TOCHeading"s wanted.**
-- **Rate Limits:**
-  - **Standard Time Limit:** PubChem has a standard time limit of **30 seconds** per web service request. If a request is not completed within the 30-second limit for any reason, a timeout error will be returned. To work around certain slower operations, one may use an ‘asynchronous’ approach, where a so-called ‘key’ is returned as a response to the initial request. This key is then used to check periodically whether the operation has finished, and, when complete, retrieve the results.
-  - Request Volume Limitations:
-    - No more than **5 requests per second.**
-    - No more than **400 requests per minute.**
-    - No longer than **300 second running time per minute.**
-  - Additional Limits:
-    - [Dynamic Request Throttling](https://pubchemdocs.ncbi.nlm.nih.gov/dynamic-request-throttling)
-    - _MaxRecords - integer - maximum number of hits - 2M_
-
-- **Database Choice:** [MongoDB](https://www.mongodb.com/)
-
-## API Creation & Documentation
-
-## UI-API Connection
