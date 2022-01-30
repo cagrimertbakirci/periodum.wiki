@@ -1,1 +1,0 @@
-Welcome to Periodum, the largest interactive & open-source chemistry project on GitHub.
